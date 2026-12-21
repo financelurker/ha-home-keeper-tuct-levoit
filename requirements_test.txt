@@ -1,3 +1,8 @@
 # Keep in sync with the minimum Home Assistant version (hacs.json).
 pytest-homeassistant-custom-component==0.13.373
 ruff==0.16.9
+# pytest-homeassistant-custom-component 0.13.373 (Home Assistant 2026.10) patches
+# habluetooth.util.recover_adapter in its fixtures; habluetooth 10 (2026-12-20)
+# removed it, and nothing pins habluetooth on the way in. Lift this pin together
+# with the pytest-homeassistant-custom-component version.
+habluetooth<10
